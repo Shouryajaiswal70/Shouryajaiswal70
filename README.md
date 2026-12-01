@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Shourya Jaiswal 👋
 
-<!--
-**Shouryajaiswal70/Shouryajaiswal70** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Python | SQL | Excel | Power BI
 
-Here are some ideas to get you started:
+I'm a B.Com (Hons) student at the University of Delhi, currently building my skills in Data Analytics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📊 Interested in data analysis and visualization.
+- 🐍 Working with Python, Pandas and NumPy.
+- 🗄️ Practicing SQL and database querying.
+- 📈 Learning Power BI and building analytical projects.
+- 🎯 Focused on developing practical, real-world data analysis skills.
+
+### Connect with me
+
+[LinkedIn](https://www.linkedin.com/in/shourya-jaiswal-814a22411)
