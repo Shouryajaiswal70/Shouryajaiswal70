@@ -1,6 +1,6 @@
 # Hi, I'm Shourya Jaiswal 👋
 
-### Aspiring Data Analyst | Python | SQL | Excel | Power BI
+### Data Analyst | Python | SQL | Excel | Power BI | Tableau | GenAI
 
 I'm a B.Com (Hons) student at the University of Delhi, currently building my skills in Data Analytics.
 
